@@ -1,0 +1,16 @@
+{
+  "qe": {
+    "pseudo_dir": "/path/to/SSSP_efficiency",
+    "ecutwfc": 50,
+    "ecutrho": 400,
+    "kspacing": 0.30,
+    "vdw_corr": "dft-d3",
+    "starting_magnetization": {"Ni": 0.5}
+  },
+  "vasp": {
+    "ENCUT": 520,
+    "kspacing": 0.30,
+    "IVDW": 12,
+    "potcar_map": {"Ni": "Ni_pv", "Al": "Al", "Si": "Si", "O": "O", "C": "C", "H": "H"}
+  }
+}

@@ -1,0 +1,12 @@
+[project]
+name = "zeoagent"
+version = "0.1.0"
+description = "Agentic MLIP + DFT screening of Ni sites in zeolites for olefin oligomerisation"
+requires-python = ">=3.10"
+dependencies = ["ase>=3.23", "numpy", "matplotlib", "mace-torch", "torch>=2.2,<2.7", "anthropic>=0.40"]
+
+[project.scripts]
+zeoagent = "zeoagent.__main__:main"
+
+[tool.setuptools]
+packages = ["zeoagent"]

@@ -1,0 +1,282 @@
+{
+ "committee": [
+  "medium",
+  "small"
+ ],
+ "threshold": 0.1,
+ "sites": {},
+ "results": {
+  "Ni6MR_0_02": {
+   "site_id": "Ni6MR_0_02",
+   "kind": "Ni2+_6MR",
+   "label": "6MR meta (Al-Si-Al)",
+   "E_ads_mlip": {
+    "per_model": {
+     "medium": -0.7795,
+     "small": -1.042
+    },
+    "mean": -0.9108,
+    "std": 0.1313,
+    "spread": 0.2625
+   },
+   "checks_bare": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "fmax": 0.0498
+    }
+   },
+   "checks_ads": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "Ni_C_min": 2.338,
+     "C_C": 1.365,
+     "fmax": 0.0494
+    }
+   },
+   "uncertain": true,
+   "decision": "send_to_dft",
+   "files": {
+    "bare": "runs/sod_demo/structures/Ni6MR_0_02_bare.extxyz",
+    "ads": "runs/sod_demo/structures/Ni6MR_0_02_C2H4.extxyz"
+   },
+   "dft_jobs": [
+    "runs/sod_demo/dft/qe/Ni6MR_0_02_bare",
+    "runs/sod_demo/dft/qe/Ni6MR_0_02_C2H4",
+    "runs/sod_demo/dft/qe/C2H4_gas",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_02_bare",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_02_C2H4",
+    "runs/sod_demo/dft/vasp/C2H4_gas"
+   ]
+  },
+  "Ni6MR_0_03": {
+   "site_id": "Ni6MR_0_03",
+   "kind": "Ni2+_6MR",
+   "label": "6MR para (Al-Si-Si-Al)",
+   "E_ads_mlip": {
+    "per_model": {
+     "medium": -0.6613,
+     "small": -0.7822
+    },
+    "mean": -0.7218,
+    "std": 0.0604,
+    "spread": 0.1209
+   },
+   "checks_bare": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "fmax": 0.0488
+    }
+   },
+   "checks_ads": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "Ni_C_min": 2.357,
+     "C_C": 1.36,
+     "fmax": 0.0488
+    }
+   },
+   "uncertain": true,
+   "decision": "send_to_dft",
+   "files": {
+    "bare": "runs/sod_demo/structures/Ni6MR_0_03_bare.extxyz",
+    "ads": "runs/sod_demo/structures/Ni6MR_0_03_C2H4.extxyz"
+   },
+   "dft_jobs": [
+    "runs/sod_demo/dft/qe/Ni6MR_0_03_bare",
+    "runs/sod_demo/dft/qe/Ni6MR_0_03_C2H4",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_03_bare",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_03_C2H4"
+   ]
+  },
+  "Ni6MR_0_04": {
+   "site_id": "Ni6MR_0_04",
+   "kind": "Ni2+_6MR",
+   "label": "6MR meta (Al-Si-Al)",
+   "E_ads_mlip": {
+    "per_model": {
+     "medium": -0.8659,
+     "small": -1.1615
+    },
+    "mean": -1.0137,
+    "std": 0.1478,
+    "spread": 0.2956
+   },
+   "checks_bare": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "fmax": 0.04
+    }
+   },
+   "checks_ads": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "Ni_C_min": 2.316,
+     "C_C": 1.372,
+     "fmax": 0.0467
+    }
+   },
+   "uncertain": true,
+   "decision": "send_to_dft",
+   "files": {
+    "bare": "runs/sod_demo/structures/Ni6MR_0_04_bare.extxyz",
+    "ads": "runs/sod_demo/structures/Ni6MR_0_04_C2H4.extxyz"
+   },
+   "dft_jobs": [
+    "runs/sod_demo/dft/qe/Ni6MR_0_04_bare",
+    "runs/sod_demo/dft/qe/Ni6MR_0_04_C2H4",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_04_bare",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_04_C2H4"
+   ]
+  },
+  "Ni6MR_0_14": {
+   "site_id": "Ni6MR_0_14",
+   "kind": "Ni2+_6MR",
+   "label": "6MR para (Al-Si-Si-Al)",
+   "E_ads_mlip": {
+    "per_model": {
+     "medium": -0.6787,
+     "small": -0.8062
+    },
+    "mean": -0.7425,
+    "std": 0.0637,
+    "spread": 0.1275
+   },
+   "checks_bare": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "fmax": 0.0472
+    }
+   },
+   "checks_ads": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 4,
+     "Ni_C_min": 2.365,
+     "C_C": 1.36,
+     "fmax": 0.0475
+    }
+   },
+   "uncertain": true,
+   "decision": "send_to_dft",
+   "files": {
+    "bare": "runs/sod_demo/structures/Ni6MR_0_14_bare.extxyz",
+    "ads": "runs/sod_demo/structures/Ni6MR_0_14_C2H4.extxyz"
+   },
+   "dft_jobs": [
+    "runs/sod_demo/dft/qe/Ni6MR_0_14_bare",
+    "runs/sod_demo/dft/qe/Ni6MR_0_14_C2H4",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_14_bare",
+    "runs/sod_demo/dft/vasp/Ni6MR_0_14_C2H4"
+   ]
+  },
+  "NiOH_T0": {
+   "site_id": "NiOH_T0",
+   "kind": "NiOH+_1Al",
+   "label": "isolated Al",
+   "E_ads_mlip": {
+    "per_model": {
+     "medium": -0.2072,
+     "small": -0.2817
+    },
+    "mean": -0.2445,
+    "std": 0.0372,
+    "spread": 0.0745
+   },
+   "checks_bare": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 3,
+     "fmax": 0.0479
+    }
+   },
+   "checks_ads": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 3,
+     "Ni_C_min": 2.369,
+     "C_C": 1.356,
+     "fmax": 0.0459
+    }
+   },
+   "uncertain": false,
+   "decision": "trust_mlip",
+   "files": {
+    "bare": "runs/sod_demo/structures/NiOH_T0_bare.extxyz",
+    "ads": "runs/sod_demo/structures/NiOH_T0_C2H4.extxyz"
+   }
+  },
+  "NiOH_T1": {
+   "site_id": "NiOH_T1",
+   "kind": "NiOH+_1Al",
+   "label": "isolated Al",
+   "E_ads_mlip": {
+    "per_model": {
+     "medium": -0.1778,
+     "small": -0.3082
+    },
+    "mean": -0.243,
+    "std": 0.0652,
+    "spread": 0.1303
+   },
+   "checks_bare": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 3,
+     "fmax": 0.0453
+    }
+   },
+   "checks_ads": {
+    "ok": true,
+    "problems": [],
+    "metrics": {
+     "net_formal_charge": 0,
+     "Ni_O_coordination": 3,
+     "Ni_C_min": 2.352,
+     "C_C": 1.357,
+     "fmax": 0.0389
+    }
+   },
+   "uncertain": true,
+   "decision": "send_to_dft",
+   "files": {
+    "bare": "runs/sod_demo/structures/NiOH_T1_bare.extxyz",
+    "ads": "runs/sod_demo/structures/NiOH_T1_C2H4.extxyz"
+   },
+   "dft_jobs": [
+    "runs/sod_demo/dft/qe/NiOH_T1_bare",
+    "runs/sod_demo/dft/qe/NiOH_T1_C2H4",
+    "runs/sod_demo/dft/vasp/NiOH_T1_bare",
+    "runs/sod_demo/dft/vasp/NiOH_T1_C2H4"
+   ]
+  }
+ }
+}

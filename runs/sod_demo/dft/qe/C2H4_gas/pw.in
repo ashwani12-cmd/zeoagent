@@ -1,0 +1,49 @@
+&CONTROL
+   calculation      = 'relax'
+   tprnfor          = .true.
+   outdir           = './tmp'
+   prefix           = 'C2H4_gas'
+   forc_conv_thr    = 0.001
+   pseudo_dir       = './pseudo'
+/
+&SYSTEM
+   ecutwfc          = 50
+   ecutrho          = 400
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'gaussian'
+   nspin            = 1
+   vdw_corr         = 'dft-d3'
+   ntyp             = 2
+   nat              = 6
+   ibrav            = 0
+/
+&ELECTRONS
+   conv_thr         = 1e-07
+   mixing_beta      = 0.3
+/
+&IONS
+   ion_dynamics     = 'bfgs'
+/
+&CELL
+/
+ATOMIC_SPECIES
+C  12.011 C.pbe-n-kjpaw_psl.1.0.0.UPF
+H  1.008 H.pbe-rrkjus_psl.1.0.0.UPF
+
+K_POINTS automatic
+1 1 1  0 0 0
+
+CELL_PARAMETERS angstrom
+15.00000000000000 0.00000000000000 0.00000000000000
+0.00000000000000 15.00000000000000 0.00000000000000
+0.00000000000000 0.00000000000000 15.00000000000000
+
+ATOMIC_POSITIONS angstrom
+C  7.5000000000 7.5000000000 8.1674800000  
+C  7.5000000000 7.5000000000 6.8325200000  
+H  7.5000000000 8.4228320000 8.7376950000  
+H  7.5000000000 6.5771680000 8.7376950000  
+H  7.5000000000 8.4228320000 6.2623050000  
+H  7.5000000000 6.5771680000 6.2623050000  
+
